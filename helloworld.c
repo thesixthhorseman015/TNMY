@@ -5,3 +5,5 @@ int main()
 	printf("Hello World! This is Geeksforgeeks.org"
 	return 0;
 }
+
+print(f"tamay")
